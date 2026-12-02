@@ -105,6 +105,15 @@
     "p": 1,
     "sg": 2
   },
+  "aceitunas rellenas": {
+    "kcal": 133.0,
+    "p": 0.0,
+    "c": 6.67,
+    "f": 13.33,
+    "fb": 0.0,
+    "sg": 0.0,
+    "na": 1667.0
+  },
   "acerola juice raw": {
     "c": 4.8,
     "f": 0.3,
@@ -16301,6 +16310,15 @@
     "p": 21.3,
     "sg": 0.0
   },
+  "chicken nuggets": {
+    "kcal": 265.0,
+    "p": 15.4,
+    "c": 16.2,
+    "f": 15.4,
+    "fb": 0.5,
+    "sg": 0.0,
+    "na": 450.0
+  },
   "chicken nuggets dark and white meat precooked frozen not reheated": {
     "c": 16.1,
     "f": 17.3,
@@ -18404,6 +18422,15 @@
     "na": 371.0,
     "p": 8.1,
     "sg": 30.9
+  },
+  "cookies and oreos for topping": {
+    "kcal": 476.0,
+    "p": 4.8,
+    "c": 70.2,
+    "f": 21.5,
+    "fb": 3.2,
+    "sg": 36.0,
+    "na": 528.0
   },
   "cookies animal crackers includes arrowroot tea biscuits": {
     "c": 74.1,
@@ -23208,6 +23235,15 @@
     "na": 500,
     "p": 22,
     "sg": 0
+  },
+  "dulce de guayaba": {
+    "kcal": 315.0,
+    "p": 6.8,
+    "c": 55.4,
+    "f": 7.3,
+    "fb": 0.0,
+    "sg": 49.7,
+    "na": 129.0
   },
   "dulce de leche": {
     "c": 55.4,
@@ -45872,6 +45908,15 @@
     "p": 4.3,
     "sg": 21.3
   },
+  "pillsbury crescent dough": {
+    "kcal": 333.0,
+    "p": 6.06,
+    "c": 45.45,
+    "f": 15.15,
+    "fb": 0.0,
+    "sg": 18.18,
+    "na": 606.0
+  },
   "pillsbury crusty french loaf refrigerated dough": {
     "c": 46.4,
     "f": 2.9,
@@ -46645,6 +46690,15 @@
     "na": 23.0,
     "p": 2.6,
     "sg": 0.0
+  },
+  "poké sauce": {
+    "kcal": 184.0,
+    "p": 7.7,
+    "c": 60.5,
+    "f": 18.3,
+    "fb": 1.0,
+    "sg": 10.3,
+    "na": 3200.0
   },
   "polenta": {
     "c": 80.8,
@@ -62584,6 +62638,15 @@
     "p": 7.14,
     "sg": 4.76
   },
+  "tacos": {
+    "kcal": 204.0,
+    "p": 10.62,
+    "c": 22.12,
+    "f": 9.73,
+    "fb": 3.5,
+    "sg": 2.65,
+    "na": 372.0
+  },
   "tagliatelle": {
     "c": 74.7,
     "f": 1.5,
@@ -67237,13 +67300,13 @@
     "sg": 0.0
   },
   "venison shoulder": {
+    "kcal": 271.0,
+    "p": 59.4,
     "c": 0.0,
     "f": 3.7,
     "fb": 0.0,
-    "kcal": 271.0,
-    "na": 950.0,
-    "p": 59.4,
-    "sg": 0.0
+    "sg": 0.0,
+    "na": 950.0
   },
   "vermicelli": {
     "c": 76.6,
@@ -69004,6 +69067,15 @@
     "na": 431.0,
     "p": 21.57,
     "sg": 0.0
+  },
+  "wrench seasoning": {
+    "kcal": 465.0,
+    "p": 10.8,
+    "c": 63.5,
+    "f": 18.3,
+    "fb": 5.0,
+    "sg": 4.4,
+    "na": 1330.0
   },
   "x 250g scotch fillet steaks": {
     "c": 9.0,
