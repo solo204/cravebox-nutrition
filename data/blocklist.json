@@ -46,6 +46,542 @@
     "low calorie tortillas": {
       "reason": "f=19.2g fat — not low calorie. Autotune data is wrong.",
       "quarantined_at": "2026-11-05"
+    },
+    "almidón de maíz": {
+      "reason": "USDA API fallback matched non-English text to 'Dulce de leche' (315 kcal, 55.4 c, 129 na); values unrelated to this ingredient.",
+      "quarantined_at": "2026-12-16"
+    },
+    "bicarbonato de sodio": {
+      "reason": "USDA API fallback matched non-English text to 'Dulce de leche' (315 kcal, 55.4 c, 129 na); values unrelated to this ingredient.",
+      "quarantined_at": "2026-12-16"
+    },
+    "catupiry": {
+      "reason": "USDA API fallback matched non-English text to 'Dulce de leche' (315 kcal, 55.4 c, 129 na); values unrelated to this ingredient.",
+      "quarantined_at": "2026-12-16"
+    },
+    "clara de huevo": {
+      "reason": "USDA API fallback matched non-English text to 'Dulce de leche' (315 kcal, 55.4 c, 129 na); values unrelated to this ingredient.",
+      "quarantined_at": "2026-12-16"
+    },
+    "clavos de olor": {
+      "reason": "USDA API fallback matched non-English text to 'Dulce de leche' (315 kcal, 55.4 c, 129 na); values unrelated to this ingredient.",
+      "quarantined_at": "2026-12-16"
+    },
+    "colher de chá cominho": {
+      "reason": "USDA API fallback matched non-English text to 'Dulce de leche' (315 kcal, 55.4 c, 129 na); values unrelated to this ingredient.",
+      "quarantined_at": "2026-12-16"
+    },
+    "colher de chá extrato baunilha": {
+      "reason": "USDA API fallback matched non-English text to 'Dulce de leche' (315 kcal, 55.4 c, 129 na); values unrelated to this ingredient.",
+      "quarantined_at": "2026-12-16"
+    },
+    "colher de chá noz moscada": {
+      "reason": "USDA API fallback matched non-English text to 'Dulce de leche' (315 kcal, 55.4 c, 129 na); values unrelated to this ingredient.",
+      "quarantined_at": "2026-12-16"
+    },
+    "colher de chá sal": {
+      "reason": "USDA API fallback matched non-English text to 'Dulce de leche' (315 kcal, 55.4 c, 129 na); values unrelated to this ingredient.",
+      "quarantined_at": "2026-12-16"
+    },
+    "colher de chá óleo": {
+      "reason": "USDA API fallback matched non-English text to 'Dulce de leche' (315 kcal, 55.4 c, 129 na); values unrelated to this ingredient.",
+      "quarantined_at": "2026-12-16"
+    },
+    "colher de sopa açúcar mascavo": {
+      "reason": "USDA API fallback matched non-English text to 'Dulce de leche' (315 kcal, 55.4 c, 129 na); values unrelated to this ingredient.",
+      "quarantined_at": "2026-12-16"
+    },
+    "colher de sopa baunilha": {
+      "reason": "USDA API fallback matched non-English text to 'Dulce de leche' (315 kcal, 55.4 c, 129 na); values unrelated to this ingredient.",
+      "quarantined_at": "2026-12-16"
+    },
+    "colher de sopa manteiga": {
+      "reason": "USDA API fallback matched non-English text to 'Dulce de leche' (315 kcal, 55.4 c, 129 na); values unrelated to this ingredient.",
+      "quarantined_at": "2026-12-16"
+    },
+    "colher de sopa mostarda dijon": {
+      "reason": "USDA API fallback matched non-English text to 'Dulce de leche' (315 kcal, 55.4 c, 129 na); values unrelated to this ingredient.",
+      "quarantined_at": "2026-12-16"
+    },
+    "colher de sopa mostarda em grãos": {
+      "reason": "USDA API fallback matched non-English text to 'Dulce de leche' (315 kcal, 55.4 c, 129 na); values unrelated to this ingredient.",
+      "quarantined_at": "2026-12-16"
+    },
+    "colheres de sopa azeite": {
+      "reason": "USDA API fallback matched non-English text to 'Dulce de leche' (315 kcal, 55.4 c, 129 na); values unrelated to this ingredient.",
+      "quarantined_at": "2026-12-16"
+    },
+    "colheres de sopa açúcar mascavo": {
+      "reason": "USDA API fallback matched non-English text to 'Dulce de leche' (315 kcal, 55.4 c, 129 na); values unrelated to this ingredient.",
+      "quarantined_at": "2026-12-16"
+    },
+    "colheres de sopa farinha": {
+      "reason": "USDA API fallback matched non-English text to 'Dulce de leche' (315 kcal, 55.4 c, 129 na); values unrelated to this ingredient.",
+      "quarantined_at": "2026-12-16"
+    },
+    "colheres de sopa manteiga": {
+      "reason": "USDA API fallback matched non-English text to 'Dulce de leche' (315 kcal, 55.4 c, 129 na); values unrelated to this ingredient.",
+      "quarantined_at": "2026-12-16"
+    },
+    "colheres de sopa molho ingles": {
+      "reason": "USDA API fallback matched non-English text to 'Dulce de leche' (315 kcal, 55.4 c, 129 na); values unrelated to this ingredient.",
+      "quarantined_at": "2026-12-16"
+    },
+    "crema de leche": {
+      "reason": "USDA API fallback matched non-English text to 'Dulce de leche' (315 kcal, 55.4 c, 129 na); values unrelated to this ingredient.",
+      "quarantined_at": "2026-12-16"
+    },
+    "cubinho de caldo frango": {
+      "reason": "USDA API fallback matched non-English text to 'Dulce de leche' (315 kcal, 55.4 c, 129 na); values unrelated to this ingredient.",
+      "quarantined_at": "2026-12-16"
+    },
+    "de ajo": {
+      "reason": "USDA API fallback matched non-English text to 'Dulce de leche' (315 kcal, 55.4 c, 129 na); values unrelated to this ingredient.",
+      "quarantined_at": "2026-12-16"
+    },
+    "de ajo enteros": {
+      "reason": "USDA API fallback matched non-English text to 'Dulce de leche' (315 kcal, 55.4 c, 129 na); values unrelated to this ingredient.",
+      "quarantined_at": "2026-12-16"
+    },
+    "de alho": {
+      "reason": "USDA API fallback matched non-English text to 'Dulce de leche' (315 kcal, 55.4 c, 129 na); values unrelated to this ingredient.",
+      "quarantined_at": "2026-12-16"
+    },
+    "de alho picados": {
+      "reason": "USDA API fallback matched non-English text to 'Dulce de leche' (315 kcal, 55.4 c, 129 na); values unrelated to this ingredient.",
+      "quarantined_at": "2026-12-16"
+    },
+    "de amêndoas laminadas": {
+      "reason": "USDA API fallback matched non-English text to 'Dulce de leche' (315 kcal, 55.4 c, 129 na); values unrelated to this ingredient.",
+      "quarantined_at": "2026-12-16"
+    },
+    "de azeite": {
+      "reason": "USDA API fallback matched non-English text to 'Dulce de leche' (315 kcal, 55.4 c, 129 na); values unrelated to this ingredient.",
+      "quarantined_at": "2026-12-16"
+    },
+    "de açúcar mascavo": {
+      "reason": "USDA API fallback matched non-English text to 'Dulce de leche' (315 kcal, 55.4 c, 129 na); values unrelated to this ingredient.",
+      "quarantined_at": "2026-12-16"
+    },
+    "de castanhas caju picadas": {
+      "reason": "USDA API fallback matched non-English text to 'Dulce de leche' (315 kcal, 55.4 c, 129 na); values unrelated to this ingredient.",
+      "quarantined_at": "2026-12-16"
+    },
+    "de chá cominho": {
+      "reason": "USDA API fallback matched non-English text to 'Dulce de leche' (315 kcal, 55.4 c, 129 na); values unrelated to this ingredient.",
+      "quarantined_at": "2026-12-16"
+    },
+    "de chá extrato baunilha": {
+      "reason": "USDA API fallback matched non-English text to 'Dulce de leche' (315 kcal, 55.4 c, 129 na); values unrelated to this ingredient.",
+      "quarantined_at": "2026-12-16"
+    },
+    "de chá noz moscada": {
+      "reason": "USDA API fallback matched non-English text to 'Dulce de leche' (315 kcal, 55.4 c, 129 na); values unrelated to this ingredient.",
+      "quarantined_at": "2026-12-16"
+    },
+    "de chá pimenta vermelha em flocos": {
+      "reason": "USDA API fallback matched non-English text to 'Dulce de leche' (315 kcal, 55.4 c, 129 na); values unrelated to this ingredient.",
+      "quarantined_at": "2026-12-16"
+    },
+    "de chá sal": {
+      "reason": "USDA API fallback matched non-English text to 'Dulce de leche' (315 kcal, 55.4 c, 129 na); values unrelated to this ingredient.",
+      "quarantined_at": "2026-12-16"
+    },
+    "de chá óleo": {
+      "reason": "USDA API fallback matched non-English text to 'Dulce de leche' (315 kcal, 55.4 c, 129 na); values unrelated to this ingredient.",
+      "quarantined_at": "2026-12-16"
+    },
+    "de colher sopa páprica": {
+      "reason": "USDA API fallback matched non-English text to 'Dulce de leche' (315 kcal, 55.4 c, 129 na); values unrelated to this ingredient.",
+      "quarantined_at": "2026-12-16"
+    },
+    "de comino molido": {
+      "reason": "USDA API fallback matched non-English text to 'Dulce de leche' (315 kcal, 55.4 c, 129 na); values unrelated to this ingredient.",
+      "quarantined_at": "2026-12-16"
+    },
+    "de damascos em calda": {
+      "reason": "USDA API fallback matched non-English text to 'Dulce de leche' (315 kcal, 55.4 c, 129 na); values unrelated to this ingredient.",
+      "quarantined_at": "2026-12-16"
+    },
+    "de flocos aveia": {
+      "reason": "USDA API fallback matched non-English text to 'Dulce de leche' (315 kcal, 55.4 c, 129 na); values unrelated to this ingredient.",
+      "quarantined_at": "2026-12-16"
+    },
+    "de hogao": {
+      "reason": "USDA API fallback matched non-English text to 'Dulce de leche' (315 kcal, 55.4 c, 129 na); values unrelated to this ingredient.",
+      "quarantined_at": "2026-12-16"
+    },
+    "de leite evaporado": {
+      "reason": "USDA API fallback matched non-English text to 'Dulce de leche' (315 kcal, 55.4 c, 129 na); values unrelated to this ingredient.",
+      "quarantined_at": "2026-12-16"
+    },
+    "de miolo acém cortado em cubos": {
+      "reason": "USDA API fallback matched non-English text to 'Dulce de leche' (315 kcal, 55.4 c, 129 na); values unrelated to this ingredient.",
+      "quarantined_at": "2026-12-16"
+    },
+    "de nozes": {
+      "reason": "USDA API fallback matched non-English text to 'Dulce de leche' (315 kcal, 55.4 c, 129 na); values unrelated to this ingredient.",
+      "quarantined_at": "2026-12-16"
+    },
+    "de peito frango": {
+      "reason": "USDA API fallback matched non-English text to 'Dulce de leche' (315 kcal, 55.4 c, 129 na); values unrelated to this ingredient.",
+      "quarantined_at": "2026-12-16"
+    },
+    "de salsinha picada": {
+      "reason": "USDA API fallback matched non-English text to 'Dulce de leche' (315 kcal, 55.4 c, 129 na); values unrelated to this ingredient.",
+      "quarantined_at": "2026-12-16"
+    },
+    "de sementes girassól cruas": {
+      "reason": "USDA API fallback matched non-English text to 'Dulce de leche' (315 kcal, 55.4 c, 129 na); values unrelated to this ingredient.",
+      "quarantined_at": "2026-12-16"
+    },
+    "de sopa azeite": {
+      "reason": "USDA API fallback matched non-English text to 'Dulce de leche' (315 kcal, 55.4 c, 129 na); values unrelated to this ingredient.",
+      "quarantined_at": "2026-12-16"
+    },
+    "de sopa açúcar mascavo": {
+      "reason": "USDA API fallback matched non-English text to 'Dulce de leche' (315 kcal, 55.4 c, 129 na); values unrelated to this ingredient.",
+      "quarantined_at": "2026-12-16"
+    },
+    "de sopa baunilha": {
+      "reason": "USDA API fallback matched non-English text to 'Dulce de leche' (315 kcal, 55.4 c, 129 na); values unrelated to this ingredient.",
+      "quarantined_at": "2026-12-16"
+    },
+    "de sopa farinha": {
+      "reason": "USDA API fallback matched non-English text to 'Dulce de leche' (315 kcal, 55.4 c, 129 na); values unrelated to this ingredient.",
+      "quarantined_at": "2026-12-16"
+    },
+    "de sopa manteiga": {
+      "reason": "USDA API fallback matched non-English text to 'Dulce de leche' (315 kcal, 55.4 c, 129 na); values unrelated to this ingredient.",
+      "quarantined_at": "2026-12-16"
+    },
+    "de sopa molho ingles": {
+      "reason": "USDA API fallback matched non-English text to 'Dulce de leche' (315 kcal, 55.4 c, 129 na); values unrelated to this ingredient.",
+      "quarantined_at": "2026-12-16"
+    },
+    "de sopa mostarda dijon": {
+      "reason": "USDA API fallback matched non-English text to 'Dulce de leche' (315 kcal, 55.4 c, 129 na); values unrelated to this ingredient.",
+      "quarantined_at": "2026-12-16"
+    },
+    "de sopa mostarda em grãos": {
+      "reason": "USDA API fallback matched non-English text to 'Dulce de leche' (315 kcal, 55.4 c, 129 na); values unrelated to this ingredient.",
+      "quarantined_at": "2026-12-16"
+    },
+    "de uva passa": {
+      "reason": "USDA API fallback matched non-English text to 'Dulce de leche' (315 kcal, 55.4 c, 129 na); values unrelated to this ingredient.",
+      "quarantined_at": "2026-12-16"
+    },
+    "de uvas passas": {
+      "reason": "USDA API fallback matched non-English text to 'Dulce de leche' (315 kcal, 55.4 c, 129 na); values unrelated to this ingredient.",
+      "quarantined_at": "2026-12-16"
+    },
+    "de vingar vinho tinto": {
+      "reason": "USDA API fallback matched non-English text to 'Dulce de leche' (315 kcal, 55.4 c, 129 na); values unrelated to this ingredient.",
+      "quarantined_at": "2026-12-16"
+    },
+    "de água morna": {
+      "reason": "USDA API fallback matched non-English text to 'Dulce de leche' (315 kcal, 55.4 c, 129 na); values unrelated to this ingredient.",
+      "quarantined_at": "2026-12-16"
+    },
+    "dentes de alho": {
+      "reason": "USDA API fallback matched non-English text to 'Dulce de leche' (315 kcal, 55.4 c, 129 na); values unrelated to this ingredient.",
+      "quarantined_at": "2026-12-16"
+    },
+    "des öls der getrockneten tomaten": {
+      "reason": "USDA API fallback matched non-English text to 'Dulce de leche' (315 kcal, 55.4 c, 129 na); values unrelated to this ingredient.",
+      "quarantined_at": "2026-12-16"
+    },
+    "extracto de vainilla": {
+      "reason": "USDA API fallback matched non-English text to 'Dulce de leche' (315 kcal, 55.4 c, 129 na); values unrelated to this ingredient.",
+      "quarantined_at": "2026-12-16"
+    },
+    "jalea de piña": {
+      "reason": "USDA API fallback matched non-English text to 'Dulce de leche' (315 kcal, 55.4 c, 129 na); values unrelated to this ingredient.",
+      "quarantined_at": "2026-12-16"
+    },
+    "jugo de naranja o piña": {
+      "reason": "USDA API fallback matched non-English text to 'Dulce de leche' (315 kcal, 55.4 c, 129 na); values unrelated to this ingredient.",
+      "quarantined_at": "2026-12-16"
+    },
+    "jugo de piña": {
+      "reason": "USDA API fallback matched non-English text to 'Dulce de leche' (315 kcal, 55.4 c, 129 na); values unrelated to this ingredient.",
+      "quarantined_at": "2026-12-16"
+    },
+    "jugos de cocción": {
+      "reason": "USDA API fallback matched non-English text to 'Dulce de leche' (315 kcal, 55.4 c, 129 na); values unrelated to this ingredient.",
+      "quarantined_at": "2026-12-16"
+    },
+    "lata de damascos em calda": {
+      "reason": "USDA API fallback matched non-English text to 'Dulce de leche' (315 kcal, 55.4 c, 129 na); values unrelated to this ingredient.",
+      "quarantined_at": "2026-12-16"
+    },
+    "leche completa": {
+      "reason": "USDA API fallback matched non-English text to 'Dulce de leche' (315 kcal, 55.4 c, 129 na); values unrelated to this ingredient.",
+      "quarantined_at": "2026-12-16"
+    },
+    "leche evaporada": {
+      "reason": "USDA API fallback matched non-English text to 'Dulce de leche' (315 kcal, 55.4 c, 129 na); values unrelated to this ingredient.",
+      "quarantined_at": "2026-12-16"
+    },
+    "mezcla de cinco especias": {
+      "reason": "USDA API fallback matched non-English text to 'Dulce de leche' (315 kcal, 55.4 c, 129 na); values unrelated to this ingredient.",
+      "quarantined_at": "2026-12-16"
+    },
+    "papel de horno": {
+      "reason": "USDA API fallback matched non-English text to 'Dulce de leche' (315 kcal, 55.4 c, 129 na); values unrelated to this ingredient.",
+      "quarantined_at": "2026-12-16"
+    },
+    "suco de 1 limão": {
+      "reason": "USDA API fallback matched non-English text to 'Dulce de leche' (315 kcal, 55.4 c, 129 na); values unrelated to this ingredient.",
+      "quarantined_at": "2026-12-16"
+    },
+    "suco de laranja": {
+      "reason": "USDA API fallback matched non-English text to 'Dulce de leche' (315 kcal, 55.4 c, 129 na); values unrelated to this ingredient.",
+      "quarantined_at": "2026-12-16"
+    },
+    "tigela de água quase congelada": {
+      "reason": "USDA API fallback matched non-English text to 'Dulce de leche' (315 kcal, 55.4 c, 129 na); values unrelated to this ingredient.",
+      "quarantined_at": "2026-12-16"
+    },
+    "trocitos de piña": {
+      "reason": "USDA API fallback matched non-English text to 'Dulce de leche' (315 kcal, 55.4 c, 129 na); values unrelated to this ingredient.",
+      "quarantined_at": "2026-12-16"
+    },
+    "xícara de castanhas caju picadas": {
+      "reason": "USDA API fallback matched non-English text to 'Dulce de leche' (315 kcal, 55.4 c, 129 na); values unrelated to this ingredient.",
+      "quarantined_at": "2026-12-16"
+    },
+    "xícara de sementes girassól cruas": {
+      "reason": "USDA API fallback matched non-English text to 'Dulce de leche' (315 kcal, 55.4 c, 129 na); values unrelated to this ingredient.",
+      "quarantined_at": "2026-12-16"
+    },
+    "xícara de vingar vinho tinto": {
+      "reason": "USDA API fallback matched non-English text to 'Dulce de leche' (315 kcal, 55.4 c, 129 na); values unrelated to this ingredient.",
+      "quarantined_at": "2026-12-16"
+    },
+    "xícaras de flocos aveia": {
+      "reason": "USDA API fallback matched non-English text to 'Dulce de leche' (315 kcal, 55.4 c, 129 na); values unrelated to this ingredient.",
+      "quarantined_at": "2026-12-16"
+    },
+    "yemas de huevo": {
+      "reason": "USDA API fallback matched non-English text to 'Dulce de leche' (315 kcal, 55.4 c, 129 na); values unrelated to this ingredient.",
+      "quarantined_at": "2026-12-16"
+    },
+    "zumo de naranja": {
+      "reason": "USDA API fallback matched non-English text to 'Dulce de leche' (315 kcal, 55.4 c, 129 na); values unrelated to this ingredient.",
+      "quarantined_at": "2026-12-16"
+    },
+    "aspirin-free alka-seltzer tablets": {
+      "reason": "Not a food ingredient (26,000 mg sodium).",
+      "quarantined_at": "2026-12-16"
+    },
+    "paper muffin liners": {
+      "reason": "Not a food ingredient.",
+      "quarantined_at": "2026-12-16"
+    },
+    "edible gold leaf": {
+      "reason": "Non-nutritive decoration; values are meaningless.",
+      "quarantined_at": "2026-12-16"
+    },
+    "see notes for alternative flour options": {
+      "reason": "Instruction text, not an ingredient.",
+      "quarantined_at": "2026-12-16"
+    },
+    "to serve with - optional": {
+      "reason": "Instruction text, not an ingredient.",
+      "quarantined_at": "2026-12-16"
+    },
+    "reduced-sodium": {
+      "reason": "Modifier fragment, not an ingredient.",
+      "quarantined_at": "2026-12-16"
+    },
+    "mix-ins": {
+      "reason": "Too generic, arbitrary values.",
+      "quarantined_at": "2026-12-16"
+    },
+    "taco toppings": {
+      "reason": "Too generic, arbitrary values.",
+      "quarantined_at": "2026-12-16"
+    },
+    "crunchy topping": {
+      "reason": "Too generic, arbitrary values (60 f, 2200 na).",
+      "quarantined_at": "2026-12-16"
+    },
+    "special sauce": {
+      "reason": "Vague recipe-specific sauce name, arbitrary values.",
+      "quarantined_at": "2026-12-16"
+    },
+    "atsuete with hot": {
+      "reason": "Fragment key, not an ingredient name.",
+      "quarantined_at": "2026-12-16"
+    },
+    "baile": {
+      "reason": "Unrecognized fragment key.",
+      "quarantined_at": "2026-12-16"
+    },
+    "sashi": {
+      "reason": "Unrecognized fragment key.",
+      "quarantined_at": "2026-12-16"
+    },
+    "midnight kick": {
+      "reason": "Unrecognized product/fragment key.",
+      "quarantined_at": "2026-12-16"
+    },
+    "sugary blue blood": {
+      "reason": "Unrecognized fragment key.",
+      "quarantined_at": "2026-12-16"
+    },
+    "joes grill buddy": {
+      "reason": "Unrecognized fragment key.",
+      "quarantined_at": "2026-12-16"
+    },
+    "daily queso": {
+      "reason": "Fragment key; values (31 kcal, 0.5 p) don't match cheese.",
+      "quarantined_at": "2026-12-16"
+    },
+    "washi sister sauce": {
+      "reason": "Same bad alinos values as quarantined 'rosé sauce' (3200 na).",
+      "quarantined_at": "2026-12-16"
+    },
+    "calorie spray": {
+      "reason": "Cooking spray is ~0 kcal per use; values (12.8 c) are wrong.",
+      "quarantined_at": "2026-12-16"
+    },
+    "air": {
+      "reason": "Indonesian for 'water'; given 271 kcal.",
+      "quarantined_at": "2026-12-16"
+    },
+    "air untuk wijen": {
+      "reason": "Indonesian 'water for sesame'; given 387 kcal.",
+      "quarantined_at": "2026-12-16"
+    },
+    "espresso": {
+      "reason": "Brewed espresso is ~9 kcal/100g; given 235.",
+      "quarantined_at": "2026-12-16"
+    },
+    "groundnut": {
+      "reason": "Peanut is ~567 kcal/100g; given 102.",
+      "quarantined_at": "2026-12-16"
+    },
+    "gula": {
+      "reason": "Indonesian for 'sugar'; given 22 f, 5.6 p.",
+      "quarantined_at": "2026-12-16"
+    },
+    "huevo": {
+      "reason": "Egg values wrong (8.85 c, 418 na).",
+      "quarantined_at": "2026-12-16"
+    },
+    "queso crema": {
+      "reason": "Cream cheese is ~342 kcal, ~6 p; given 250 kcal, 21 p.",
+      "quarantined_at": "2026-12-16"
+    },
+    "thai bird's eye chilies": {
+      "reason": "Chilies given 31 g fat, 0 c.",
+      "quarantined_at": "2026-12-16"
+    },
+    "sweet pepper": {
+      "reason": "Bell pepper given 250 kcal, 21 f.",
+      "quarantined_at": "2026-12-16"
+    },
+    "pimenta": {
+      "reason": "Portuguese 'pepper' given 1867 na.",
+      "quarantined_at": "2026-12-16"
+    },
+    "pimienta negra o verde": {
+      "reason": "Pepper values wrong (14.6 f, 26 c).",
+      "quarantined_at": "2026-12-16"
+    },
+    "paminta powder": {
+      "reason": "Shared garbage values with 'mylo powder'/'powdered monkfruit'.",
+      "quarantined_at": "2026-12-16"
+    },
+    "mylo powder": {
+      "reason": "Shared garbage values with 'paminta powder'/'powdered monkfruit'.",
+      "quarantined_at": "2026-12-16"
+    },
+    "powdered monkfruit": {
+      "reason": "Monkfruit sweetener is ~0 kcal; given 250.",
+      "quarantined_at": "2026-12-16"
+    },
+    "vegetables cucumber": {
+      "reason": "Cucumber given 33 kcal, 600 na.",
+      "quarantined_at": "2026-12-16"
+    },
+    "low-calorie tortillas": {
+      "reason": "Same 19.2 g fat as 'low calorie tortillas' (quarantined 2026-11-05); re-added with a hyphen.",
+      "quarantined_at": "2026-12-16"
+    },
+    "stock seasoning": {
+      "reason": "Bouillon/stock seasoning given only 198 na.",
+      "quarantined_at": "2026-12-16"
+    },
+    "cacao en polvo": {
+      "reason": "Cocoa powder given 550 kcal, 32 f.",
+      "quarantined_at": "2026-12-16"
+    },
+    "balsamic sauce": {
+      "reason": "Balsamic glaze given 56 g fat.",
+      "quarantined_at": "2026-12-16"
+    },
+    "maple flavor": {
+      "reason": "Flavoring given 467 kcal.",
+      "quarantined_at": "2026-12-16"
+    },
+    "kinder-style bars": {
+      "reason": "Chocolate bar values wrong (3 f).",
+      "quarantined_at": "2026-12-16"
+    },
+    "ruby cherries": {
+      "reason": "Cherries given 500 kcal, 30 f.",
+      "quarantined_at": "2026-12-16"
+    },
+    "aceitunas verdes": {
+      "reason": "Green olives are ~145 kcal, ~15 f; given 38 kcal, 0.9 f (copied from 'green plantains'/'salsa verde').",
+      "quarantined_at": "2026-12-16"
+    },
+    "prepared red sauce": {
+      "reason": "Marinara is ~45-80 kcal; given 164 kcal, 6.7 p.",
+      "quarantined_at": "2026-12-16"
+    },
+    "nesquik mix": {
+      "reason": "Nesquik powder is mostly sugar; given 3.8 g sugar, 1080 na (copied from 'ajillo mix').",
+      "quarantined_at": "2026-12-16"
+    },
+    "ti gou lakay flavor base marinade": {
+      "reason": "Haitian epis is ~233 kcal, 2333 na; given onion-flavored corn snack values (499 kcal).",
+      "quarantined_at": "2026-12-16"
+    },
+    "cacao seeds": {
+      "reason": "Cacao/cacao nibs are ~570+ kcal, 35-50 f; given 405 kcal, 19 f.",
+      "quarantined_at": "2026-12-16"
+    },
+    "loose leaf chai": {
+      "reason": "Dry tea leaves are ~0 kcal as used; given soy-milk chai values (copied from 'silk chai soymilk').",
+      "quarantined_at": "2026-12-16"
+    },
+    "anatto seeds": {
+      "reason": "Given boiled breadfruit seed values (168 kcal); annatto is used in tiny amounts.",
+      "quarantined_at": "2026-12-16"
+    },
+    "harina de trigo todo uso": {
+      "reason": "All-purpose flour fat is ~1-1.5 g; given 5.1 g (copied from blue corn flour).",
+      "quarantined_at": "2026-12-16"
+    },
+    "unsprayed edible rose bloom": {
+      "reason": "Given snow pea values (42 kcal; matched 'peas, edible-podded'); decorative, used in tiny amounts.",
+      "quarantined_at": "2026-12-16"
+    },
+    "calamari rings and tentacles": {
+      "reason": "Raw squid is ~81-92 kcal, ~44 mg Na (USDA); given 40 kcal, 630 mg Na.",
+      "quarantined_at": "2026-12-16"
+    },
+    "crisp baked kataifi": {
+      "reason": "Kataifi dough is ~250-360 kcal, ~1-4 g fat; even the syrup-and-nut dessert is ~420 kcal. Given 558 kcal, 38.5 g fat.",
+      "quarantined_at": "2026-12-16"
+    },
+    "dune cookies": {
+      "reason": "No product by this name; values (11.8 g protein) can't be verified.",
+      "quarantined_at": "2026-12-16"
     }
   },
 
@@ -53,5 +589,36 @@
     "vnison shoulder": "venison shoulder"
   },
 
-  "override": {}
+  "override": {
+    "arrowroot powder": {"kcal": 357.0, "p": 0.3, "c": 88.15, "f": 0.1, "fb": 3.4, "sg": 0.0, "na": 4.0},
+    "pimenta do reino": {"kcal": 251.0, "p": 10.39, "c": 63.95, "f": 3.26, "fb": 25.3, "sg": 0.64, "na": 20.0},
+    "black pepper": {"kcal": 251.0, "p": 10.39, "c": 63.95, "f": 3.26, "fb": 25.3, "sg": 0.64, "na": 20.0},
+    "white pepper": {"kcal": 296.0, "p": 10.4, "c": 68.61, "f": 2.12, "fb": 26.2, "sg": 0.0, "na": 5.0},
+    "allspice": {"kcal": 263.0, "p": 6.09, "c": 72.12, "f": 8.69, "fb": 21.6, "sg": 0.0, "na": 77.0},
+    "cardamom": {"kcal": 311.0, "p": 10.76, "c": 68.47, "f": 6.7, "fb": 28.0, "sg": 0.0, "na": 18.0},
+    "cayenne": {"kcal": 318.0, "p": 12.01, "c": 56.63, "f": 17.27, "fb": 27.2, "sg": 10.34, "na": 30.0},
+    "cinnamon": {"kcal": 247.0, "p": 3.99, "c": 80.59, "f": 1.24, "fb": 53.1, "sg": 2.17, "na": 10.0},
+    "cloves": {"kcal": 274.0, "p": 5.97, "c": 65.53, "f": 13.0, "fb": 33.9, "sg": 2.38, "na": 277.0},
+    "cumin": {"kcal": 375.0, "p": 17.81, "c": 44.24, "f": 22.27, "fb": 10.5, "sg": 2.25, "na": 168.0},
+    "fenugreek": {"kcal": 323.0, "p": 23.0, "c": 58.35, "f": 6.41, "fb": 24.6, "sg": 0.0, "na": 67.0},
+    "flaxseed": {"kcal": 534.0, "p": 18.29, "c": 28.88, "f": 42.16, "fb": 27.3, "sg": 1.55, "na": 30.0},
+    "nutmeg": {"kcal": 525.0, "p": 5.84, "c": 49.29, "f": 36.31, "fb": 20.8, "sg": 2.99, "na": 16.0},
+    "sage": {"kcal": 315.0, "p": 10.63, "c": 60.73, "f": 12.75, "fb": 40.3, "sg": 1.71, "na": 11.0},
+    "turmeric": {"kcal": 312.0, "p": 9.68, "c": 67.14, "f": 3.25, "fb": 22.7, "sg": 3.21, "na": 27.0},
+    "sumac": {"kcal": 272.0, "p": 6.7, "c": 69.0, "f": 5.9, "fb": 45.7, "sg": 0.0, "na": 0.0},
+    "chile de árbol": {"kcal": 324.0, "p": 10.58, "c": 69.86, "f": 5.81, "fb": 28.7, "sg": 41.06, "na": 91.0},
+    "chillies de arbol": {"kcal": 324.0, "p": 10.58, "c": 69.86, "f": 5.81, "fb": 28.7, "sg": 41.06, "na": 91.0},
+    "de farinha milho branco pré cozida": {"kcal": 350.0, "p": 7.3, "c": 78.6, "f": 1.8, "fb": 5.1, "sg": 2.1, "na": 0.0},
+    "de pêssegos em calda": {"kcal": 74.0, "p": 0.45, "c": 19.94, "f": 0.1, "fb": 1.3, "sg": 18.64, "na": 6.0},
+    "lata de pêssegos em calda": {"kcal": 74.0, "p": 0.45, "c": 19.94, "f": 0.1, "fb": 1.3, "sg": 18.64, "na": 6.0},
+    "dulce de guayaba": {"kcal": 292.0, "p": 0.1, "c": 72.56, "f": 0.27, "fb": 1.1, "sg": 71.62, "na": 2.0},
+    "pepperoncinis": {"kcal": 18.0, "p": 0.0, "c": 3.57, "f": 0.0, "fb": 0.0, "sg": 0.0, "na": 1179.0},
+    "tinapa flakes": {"kcal": 134.0, "p": 25.5, "c": 0.0, "f": 3.6, "fb": 0.0, "sg": 0.0, "na": 1233.0},
+    "mamasitas barbecue marinate": {"kcal": 233.3, "p": 0.0, "c": 53.3, "f": 0.0, "fb": 0.0, "sg": 26.7, "na": 3800.0},
+    "ginisa mix": {"kcal": 0.0, "p": 0.0, "c": 0.0, "f": 0.0, "fb": 0.0, "sg": 0.0, "na": 15385.0},
+    "bear and burton's w sauce": {"kcal": 77.0, "p": 0.0, "c": 19.17, "f": 0.0, "fb": 0.0, "sg": 10.03, "na": 1300.0},
+    "miracel whip balance": {"kcal": 142.0, "p": 0.4, "c": 11.1, "f": 10.0, "fb": 0.1, "sg": 5.6, "na": 920.0},
+    "nut nougat": {"kcal": 529.0, "p": 7.1, "c": 61.1, "f": 30.0, "fb": 5.1, "sg": 52.0, "na": 36.0},
+    "swak na bear brand": {"kcal": 464.0, "p": 15.15, "c": 56.06, "f": 20.0, "fb": 0.0, "sg": 33.03, "na": 273.0}
+  }
 }

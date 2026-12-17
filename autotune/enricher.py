@@ -231,7 +231,21 @@ def query_fdc_api(query: str, api_key: str, timeout: int = 10) -> Optional[dict]
     if not foods:
         return None
 
-    food = foods[0]
+    # Relevance guard: USDA search always returns *something*. For non-English
+    # text it ranked 'Dulce de leche' first for anything containing "de"
+    # (e.g. 'colher de chá sal', 'clara de huevo'), and those values were
+    # accepted blindly. Only accept a result whose description contains every
+    # meaningful query word (same rule fuzzy_match() uses for the local corpus).
+    query_words = [w for w in re.findall(r"[^\W\d_]+", query.lower()) if len(w) > 2]
+    if not query_words:
+        return None
+    food = next(
+        (f for f in foods
+         if all(w in f.get("description", "").lower() for w in query_words)),
+        None,
+    )
+    if food is None:
+        return None
     nutrients = {str(n["nutrientNumber"]): n.get("value", 0) for n in food.get("foodNutrients", [])}
 
     return {
