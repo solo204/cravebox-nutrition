@@ -1,11 +1,11 @@
 {
-  "version": "1.0.84",
-  "updated_at": "2026-12-17T03:22:08.946494+00:00",
-  "entry_count": 7754,
-  "db_version": "1.0.84",
-  "db_sha256": "efcd16c34d16644619f2711b6468a64d9f46fd4d3ca01f1e588e99c9dff2565e",
-  "synonyms_version": "1.0.84",
-  "synonyms_sha256": "6292666228d02fbdd05308d1e7df2447aa32e53a0330c8a86955cf8fa3735c2e",
+  "version": "1.0.85",
+  "updated_at": "2026-12-20T18:20:03.213005+00:00",
+  "entry_count": 7764,
+  "db_version": "1.0.85",
+  "db_sha256": "4ea6dc870ac8714bcb4af85363c8bb1a5ecf4633164b52ea17c4480d201c1396",
+  "synonyms_version": "1.0.85",
+  "synonyms_sha256": "f2335f786b6918a07980b9511da689b9d191902770e85a8dc67e17a02672eff6",
   "units_version": "1.0.76",
   "units_sha256": "acbdc00c9127b07489b5c78e27f6dc1c29c890085ba5d76e678e2d1ac16703cc",
   "min_app_version": "3.8.4"
