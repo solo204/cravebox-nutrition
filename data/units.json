@@ -505,7 +505,12 @@
     "fatia",
     "fatias",
     "maço",
-    "maços"
+    "maços",
+    "litre",
+    "litres",
+    "millilitre",
+    "millilitres",
+    "milliliters"
   ],
   "sheet_g": {
     "lasagna": 30.0,
@@ -754,6 +759,11 @@
     "xícara": 240.0,
     "xícaras": 240.0,
     "zehe": 3.0,
-    "zehen": 3.0
+    "zehen": 3.0,
+    "litre": 1000.0,
+    "litres": 1000.0,
+    "millilitre": 1.0,
+    "millilitres": 1.0,
+    "milliliters": 1.0
   }
 }
