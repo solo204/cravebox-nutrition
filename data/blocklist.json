@@ -582,6 +582,34 @@
     "dune cookies": {
       "reason": "No product by this name; values (11.8 g protein) can't be verified.",
       "quarantined_at": "2026-12-16"
+    },
+    "packet": {
+      "reason": "Junk key from scraped data; caused wrong fuzzy matches (v1.0.87).",
+      "quarantined_at": "2026-12-20"
+    },
+    "gel": {
+      "reason": "Junk key from scraped data; caused wrong fuzzy matches (v1.0.87).",
+      "quarantined_at": "2026-12-20"
+    },
+    "bowl": {
+      "reason": "Junk key from scraped data; caused wrong fuzzy matches (v1.0.87).",
+      "quarantined_at": "2026-12-20"
+    },
+    "bowl of": {
+      "reason": "Junk key from scraped data; caused wrong fuzzy matches (v1.0.87).",
+      "quarantined_at": "2026-12-20"
+    },
+    "all-purpose": {
+      "reason": "Junk key from scraped data; caused wrong fuzzy matches (v1.0.87).",
+      "quarantined_at": "2026-12-20"
+    },
+    "de agua": {
+      "reason": "Junk key from scraped data; caused wrong fuzzy matches (v1.0.87).",
+      "quarantined_at": "2026-12-20"
+    },
+    "sal y pimienta al gusto": {
+      "reason": "Junk key from scraped data; caused wrong fuzzy matches (v1.0.87).",
+      "quarantined_at": "2026-12-20"
     }
   },
 
