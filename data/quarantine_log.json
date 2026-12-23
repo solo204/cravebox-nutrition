@@ -45,7 +45,7 @@
     "sauces": {
       "reason": "Too generic — autotune assigns arbitrary sauce values.",
       "quarantined_at": "2026-11-05",
-      "last_seen_at": "2026-12-16T22:15:31+00:00",
+      "last_seen_at": "2026-12-23T20:02:16+00:00",
       "last_seen_values": {
         "kcal": 141.0,
         "p": 0.0,
@@ -59,7 +59,7 @@
     "seasoning mixture": {
       "reason": "Too generic — no meaningful nutrition data possible.",
       "quarantined_at": "2026-11-05",
-      "last_seen_at": "2026-12-16T22:15:31+00:00",
+      "last_seen_at": "2026-12-23T20:02:16+00:00",
       "last_seen_values": {
         "kcal": 125.0,
         "p": 24.11,
@@ -129,7 +129,7 @@
     "everything but the bagel seasoning": {
       "reason": "Missing all macros (p/c/f=0), only na=5900. Incomplete data.",
       "quarantined_at": "2026-11-05",
-      "last_seen_at": "2026-12-16T22:15:31+00:00",
+      "last_seen_at": "2026-12-23T20:02:16+00:00",
       "last_seen_values": {
         "kcal": 400.0,
         "p": 0.0,
@@ -1235,7 +1235,7 @@
     "mix-ins": {
       "reason": "Too generic, arbitrary values.",
       "quarantined_at": "2026-12-16",
-      "last_seen_at": "2026-12-17T03:22:08+00:00",
+      "last_seen_at": "2026-12-23T20:02:16+00:00",
       "last_seen_values": {
         "kcal": 312.0,
         "p": 0.0,
@@ -1249,7 +1249,7 @@
     "taco toppings": {
       "reason": "Too generic, arbitrary values.",
       "quarantined_at": "2026-12-16",
-      "last_seen_at": "2026-12-17T03:22:08+00:00",
+      "last_seen_at": "2026-12-23T20:02:16+00:00",
       "last_seen_values": {
         "kcal": 141.0,
         "p": 8.24,
@@ -1263,7 +1263,7 @@
     "crunchy topping": {
       "reason": "Too generic, arbitrary values (60 f, 2200 na).",
       "quarantined_at": "2026-12-16",
-      "last_seen_at": "2026-12-17T03:22:08+00:00",
+      "last_seen_at": "2026-12-23T20:02:16+00:00",
       "last_seen_values": {
         "kcal": 700.0,
         "p": 0.0,
@@ -1277,7 +1277,7 @@
     "special sauce": {
       "reason": "Vague recipe-specific sauce name, arbitrary values.",
       "quarantined_at": "2026-12-16",
-      "last_seen_at": "2026-12-17T03:22:08+00:00",
+      "last_seen_at": "2026-12-23T20:02:16+00:00",
       "last_seen_values": {
         "kcal": 571.0,
         "p": 0.0,
@@ -1305,7 +1305,7 @@
     "baile": {
       "reason": "Unrecognized fragment key.",
       "quarantined_at": "2026-12-16",
-      "last_seen_at": "2026-12-17T03:22:08+00:00",
+      "last_seen_at": "2026-12-23T20:02:16+00:00",
       "last_seen_values": {
         "kcal": 233.0,
         "p": 0.0,
@@ -1319,7 +1319,7 @@
     "sashi": {
       "reason": "Unrecognized fragment key.",
       "quarantined_at": "2026-12-16",
-      "last_seen_at": "2026-12-17T03:22:08+00:00",
+      "last_seen_at": "2026-12-23T20:02:16+00:00",
       "last_seen_values": {
         "kcal": 197.0,
         "p": 5.0,
@@ -1431,7 +1431,7 @@
     "espresso": {
       "reason": "Brewed espresso is ~9 kcal/100g; given 235.",
       "quarantined_at": "2026-12-16",
-      "last_seen_at": "2026-12-17T03:22:08+00:00",
+      "last_seen_at": "2026-12-23T20:02:16+00:00",
       "last_seen_values": {
         "kcal": 235.0,
         "p": 3.53,
@@ -1473,7 +1473,7 @@
     "huevo": {
       "reason": "Egg values wrong (8.85 c, 418 na).",
       "quarantined_at": "2026-12-16",
-      "last_seen_at": "2026-12-17T03:22:08+00:00",
+      "last_seen_at": "2026-12-23T20:02:16+00:00",
       "last_seen_values": {
         "kcal": 121.0,
         "p": 6.68,
@@ -1487,7 +1487,7 @@
     "queso crema": {
       "reason": "Cream cheese is ~342 kcal, ~6 p; given 250 kcal, 21 p.",
       "quarantined_at": "2026-12-16",
-      "last_seen_at": "2026-12-17T03:22:08+00:00",
+      "last_seen_at": "2026-12-23T20:02:16+00:00",
       "last_seen_values": {
         "kcal": 250.0,
         "p": 21.43,
@@ -1515,7 +1515,7 @@
     "sweet pepper": {
       "reason": "Bell pepper given 250 kcal, 21 f.",
       "quarantined_at": "2026-12-16",
-      "last_seen_at": "2026-12-17T03:22:08+00:00",
+      "last_seen_at": "2026-12-23T20:02:16+00:00",
       "last_seen_values": {
         "kcal": 250.0,
         "p": 3.57,
@@ -1529,7 +1529,7 @@
     "pimenta": {
       "reason": "Portuguese 'pepper' given 1867 na.",
       "quarantined_at": "2026-12-16",
-      "last_seen_at": "2026-12-17T03:22:08+00:00",
+      "last_seen_at": "2026-12-23T20:02:16+00:00",
       "last_seen_values": {
         "kcal": 33.0,
         "p": 0.0,
@@ -1585,7 +1585,7 @@
     "balsamic sauce": {
       "reason": "Balsamic glaze given 56 g fat.",
       "quarantined_at": "2026-12-16",
-      "last_seen_at": "2026-12-17T03:22:08+00:00",
+      "last_seen_at": "2026-12-23T20:02:16+00:00",
       "last_seen_values": {
         "kcal": 567.0,
         "p": 0.0,
@@ -1599,7 +1599,7 @@
     "maple flavor": {
       "reason": "Flavoring given 467 kcal.",
       "quarantined_at": "2026-12-16",
-      "last_seen_at": "2026-12-17T03:22:08+00:00",
+      "last_seen_at": "2026-12-23T20:02:16+00:00",
       "last_seen_values": {
         "kcal": 467.0,
         "p": 6.67,
@@ -1627,7 +1627,7 @@
     "ruby cherries": {
       "reason": "Cherries given 500 kcal, 30 f.",
       "quarantined_at": "2026-12-16",
-      "last_seen_at": "2026-12-17T03:22:08+00:00",
+      "last_seen_at": "2026-12-23T20:02:16+00:00",
       "last_seen_values": {
         "kcal": 500.0,
         "p": 6.67,
@@ -1762,6 +1762,34 @@
         "fb": 0.2,
         "sg": 24.2,
         "na": 300.0
+      }
+    },
+    "all-purpose": {
+      "reason": "Junk key from scraped data; caused wrong fuzzy matches (v1.0.87).",
+      "quarantined_at": "2026-12-20",
+      "last_seen_at": "2026-12-23T20:02:16+00:00",
+      "last_seen_values": {
+        "kcal": 366.0,
+        "p": 10.9,
+        "c": 77.3,
+        "f": 1.5,
+        "fb": 0.0,
+        "sg": 0.0,
+        "na": 2.0
+      }
+    },
+    "de agua": {
+      "reason": "Junk key from scraped data; caused wrong fuzzy matches (v1.0.87).",
+      "quarantined_at": "2026-12-20",
+      "last_seen_at": "2026-12-23T20:02:16+00:00",
+      "last_seen_values": {
+        "kcal": 83.0,
+        "p": 0.0,
+        "c": 8.33,
+        "f": 5.0,
+        "fb": 3.3,
+        "sg": 4.67,
+        "na": 467.0
       }
     }
   }
