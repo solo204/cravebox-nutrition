@@ -1,0 +1,21 @@
+name: Purge jsDelivr cache
+
+on:
+  push:
+    branches: [main]
+    paths:
+      - data/nutrition_version.json
+      - data/nutrition_db.json
+      - data/synonyms.json
+      - data/units.json
+
+jobs:
+  purge:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Purge jsDelivr cache for the app's nutrition files
+        run: |
+          for f in nutrition_version.json nutrition_db.json synonyms.json units.json; do
+            curl -fsS "https://purge.jsdelivr.net/gh/solo204/cravebox-nutrition@main/data/$f"
+            echo
+          done
