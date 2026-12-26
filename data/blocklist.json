@@ -2,6 +2,46 @@
   "_comment": "Human correction layer for autotune. Entries here override whatever autotune crawls.",
 
   "quarantine": {
+    "aceite": {
+      "reason": "Auto-crawled duplicate of a word synonyms already handle correctly; wrong nutrition values (removed in v1.0.88, re-added by autotune).",
+      "quarantined_at": "2026-12-25"
+    },
+    "gema": {
+      "reason": "Auto-crawled duplicate of a word synonyms already handle correctly; wrong nutrition values (removed in v1.0.88, re-added by autotune).",
+      "quarantined_at": "2026-12-25"
+    },
+    "leche": {
+      "reason": "Auto-crawled duplicate of a word synonyms already handle correctly; wrong nutrition values (removed in v1.0.88, re-added by autotune).",
+      "quarantined_at": "2026-12-25"
+    },
+    "ice": {
+      "reason": "Auto-crawled duplicate of a word synonyms already handle correctly; wrong nutrition values (removed in v1.0.88, re-added by autotune).",
+      "quarantined_at": "2026-12-25"
+    },
+    "capellini": {
+      "reason": "Auto-crawled duplicate of a word synonyms already handle correctly; wrong nutrition values (removed in v1.0.88, re-added by autotune).",
+      "quarantined_at": "2026-12-25"
+    },
+    "flavor": {
+      "reason": "Auto-crawled duplicate of a word synonyms already handle correctly; wrong nutrition values (removed in v1.0.88, re-added by autotune).",
+      "quarantined_at": "2026-12-25"
+    },
+    "vegetables 240": {
+      "reason": "Auto-crawled duplicate of a word synonyms already handle correctly; wrong nutrition values (removed in v1.0.88, re-added by autotune).",
+      "quarantined_at": "2026-12-25"
+    },
+    "dandelion root": {
+      "reason": "Auto-crawled duplicate of a word synonyms already handle correctly; wrong nutrition values (removed in v1.0.88, re-added by autotune).",
+      "quarantined_at": "2026-12-25"
+    },
+    "ajinomoto": {
+      "reason": "Auto-crawled duplicate of a word synonyms already handle correctly; wrong nutrition values (removed in v1.0.88, re-added by autotune).",
+      "quarantined_at": "2026-12-25"
+    },
+    "coca‑cola": {
+      "reason": "Auto-crawled duplicate of a word synonyms already handle correctly; wrong nutrition values (removed in v1.0.88, re-added by autotune).",
+      "quarantined_at": "2026-12-25"
+    },
     "hotdog casings": {
       "reason": "50g carbs per 100g is wrong — collagen/natural casings are not high-carb",
       "quarantined_at": "2026-10-22",

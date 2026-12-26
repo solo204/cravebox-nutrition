@@ -510,7 +510,21 @@
     "litres",
     "millilitre",
     "millilitres",
-    "milliliters"
+    "milliliters",
+    "adet",
+    "gr",
+    "sdm",
+    "sdt",
+    "buah",
+    "diş",
+    "siung",
+    "lembar",
+    "cdas",
+    "cdita",
+    "pck",
+    "ibs",
+    "bungkus",
+    "pacote"
   ],
   "sheet_g": {
     "lasagna": 30.0,
@@ -764,6 +778,20 @@
     "litres": 1000.0,
     "millilitre": 1.0,
     "millilitres": 1.0,
-    "milliliters": 1.0
+    "milliliters": 1.0,
+    "adet": 100.0,
+    "gr": 1.0,
+    "sdm": 15.0,
+    "sdt": 5.0,
+    "buah": 100.0,
+    "diş": 3.0,
+    "siung": 3.0,
+    "lembar": 5.0,
+    "cdas": 15.0,
+    "cdita": 5.0,
+    "pck": 100.0,
+    "ibs": 453.6,
+    "bungkus": 100.0,
+    "pacote": 100.0
   }
 }
