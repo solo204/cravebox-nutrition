@@ -2,6 +2,30 @@
   "_comment": "Human correction layer for autotune. Entries here override whatever autotune crawls.",
 
   "quarantine": {
+    "eggs": {
+      "reason": "Shadowed the synonym eggs->egg with dessert-like values (525 kcal/100g); \"2 large eggs\" counted 525 kcal. Fixed in v1.0.95.",
+      "quarantined_at": "2027-01-01"
+    },
+    "huevos l": {
+      "reason": "Wrong values (205 kcal, 29 g carbs); huevos synonyms now point to egg. Fixed in v1.0.95.",
+      "quarantined_at": "2027-01-01"
+    },
+    "mashed potatoes": {
+      "reason": "Dry potato-flake values (368 kcal); the parser strips \"mashed\" so it resolved to potato anyway. Removed in v1.0.95.",
+      "quarantined_at": "2027-01-01"
+    },
+    "spring onion": {
+      "reason": "Shadowed synonym spring onion->scallion with 3 kcal/0 g carbs. Removed in v1.0.95.",
+      "quarantined_at": "2027-01-01"
+    },
+    "napa cabbage": {
+      "reason": "Shadowed synonym napa cabbage->cabbage with 4 kcal/0 g carbs. Removed in v1.0.95.",
+      "quarantined_at": "2027-01-01"
+    },
+    "rotel": {
+      "reason": "357 kcal; Rotel is canned diced tomatoes with chilies (~20 kcal). Removed in v1.0.95.",
+      "quarantined_at": "2027-01-01"
+    },
     "aceite": {
       "reason": "Auto-crawled duplicate of a word synonyms already handle correctly; wrong nutrition values (removed in v1.0.88, re-added by autotune).",
       "quarantined_at": "2026-12-25"
